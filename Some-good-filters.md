@@ -1,5 +1,7 @@
 1. Get rid of the duplicate attribute modifiers! 
+
 (Simplified Chinese) 
+
 ```yml
 - !filter {
     isFullText: false,
@@ -34,7 +36,9 @@
     replace: $1$2$4$3
 }
 ```
+
 (English)
+
 ```yml
 - !filter {
     isFullText: false,
