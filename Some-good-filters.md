@@ -5,36 +5,37 @@
 ```yml
 - !filter {
     isFullText: false,
-    isRegBase64: false,
+    isRegBase64: true,
     mode: REMOVE_ALL_BUT_LAST_EXACT,
     name: combine_same_attr,
-    regExp: '^§[0-9a-fA-F]\s[+-]\d+%?\s.+$',
+    regExp: XqHsWzAtOWEtZkEtRl1cc1srLV1cZCslP1xzLisk,
     replace: ''
 }
 - !filter {
     isFullText: true,
-    isRegBase64: false,
+    isRegBase64: true,
     mode: REPLACE,
     name: remove_empty_line,
-    regExp: '(?ms).^(.?在.{2}时：)$',
-    replace: $1
+    regExp: KD9tcykuXiguP9TaLnsyfcqxo7opJA==,
+    replace: JDE=
 }
 - !filter {
     isFullText: false,
-    isRegBase64: false,
+    isRegBase64: true,
     mode: COMBINE_NEAR_MATCH,
     name: combine_empty_line,
-    regExp: ^\s*$,
+    regExp: XlxzKiQ=,
     replace: ''
 }
 - !filter {
     isFullText: true,
-    isRegBase64: false,
+    isRegBase64: true,
     mode: REPLACE,
     name: combine_hand,
-    regExp: '(?ms)^(在)(.)手(时：)$.^在(.手)时：$',
-    replace: $1$2$4$3
+    regExp: KD9tcyleKNTaKSguKcrWKMqxo7opJC5e1NooLsrWKcqxo7ok,
+    replace: JDEkMiQ0JDM=
 }
+
 ```
 
 (English)
